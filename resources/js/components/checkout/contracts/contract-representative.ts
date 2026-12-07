@@ -13,8 +13,8 @@ const SALES_REPRESENTATIVE: ContractRepresentative = {
 
 /** Representante legal en los contratos de renovaciones. */
 const RENEWAL_REPRESENTATIVE: ContractRepresentative = {
-    name: 'CRISTÓBAL VICENTE FIORI-LEGGERO VISLYON',
-    rut: '16.660.000-6',
+    name: 'CAMILO ALONSO MC-WOLFF MUÑOZ',
+    rut: '16.146.030-3',
 };
 
 export function contractRepresentative(
