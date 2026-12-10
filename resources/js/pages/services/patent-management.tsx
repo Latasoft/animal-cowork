@@ -102,7 +102,10 @@ export default function PatentManagement({ service }: PatentManagementProps) {
                                     {formatCurrency(
                                         servicePrice,
                                         service.currency,
-                                    )}
+                                    )}{' '}
+                                    <span className="text-base tracking-normal">
+                                        {service.currency}
+                                    </span>
                                 </p>
 
                                 <p className="mt-4 text-sm leading-6 text-deep-blue/70">
