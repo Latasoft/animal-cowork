@@ -126,7 +126,8 @@ export function PlanCard({ plan }: PlanCardProps) {
 
                 <div className="mt-7 text-center">
                     <p className="text-4xl font-bold tracking-[-0.04em] text-instinct sm:text-5xl text-center">
-                        {formatClp(plan.totalPrice)}
+                        {formatClp(plan.totalPrice)}{' '}
+                        <span className="text-base tracking-normal">CLP</span>
                     </p>
                 </div>
 

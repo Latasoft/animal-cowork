@@ -29,6 +29,8 @@ it('shows only active plans on the home page ordered by sort order', function ()
 
     $this->get(route('home'))
         ->assertSuccessful()
+        ->assertSee('<html lang="es-CL" translate="no"', false)
+        ->assertSee('<meta name="google" content="notranslate">', false)
         ->assertInertia(fn (Assert $page) => $page
             ->component('welcome')
             ->where('plansUnavailable', false)
